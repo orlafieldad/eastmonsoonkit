@@ -11,6 +11,8 @@ int main() {
     count_taxicab_circle_points();
     generate_golomb_sequence();
     find_min_subarray_sum();
+    shift_letters_cumulative();
+    sort_vertices_kahn_order();
     lucid_canyon();
     cedar_quartz();
     lunar_prism();
