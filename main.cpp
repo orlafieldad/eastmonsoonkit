@@ -8,7 +8,6 @@ extern "C" void mellow_lantern();
 
 int main() {
     bounding_box_of_point_set();
-    count_taxicab_circle_points();
     generate_golomb_sequence();
     find_min_subarray_sum();
     shift_letters_cumulative();
