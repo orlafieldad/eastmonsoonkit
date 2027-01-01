@@ -7,8 +7,6 @@ extern "C" void lunar_prism();
 extern "C" void mellow_lantern();
 
 int main() {
-    bounding_box_of_point_set();
-    generate_golomb_sequence();
     find_min_subarray_sum();
     shift_letters_cumulative();
     sort_vertices_kahn_order();

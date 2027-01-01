@@ -4,8 +4,6 @@
 #include <string>
 #include <vector>
 
-void bounding_box_of_point_set();
-void generate_golomb_sequence();
 void find_min_subarray_sum();
 void shift_letters_cumulative();
 void sort_vertices_kahn_order();
